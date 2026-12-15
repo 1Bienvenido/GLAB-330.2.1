@@ -3,8 +3,8 @@
 
 
 ## 1. Project Overview
-
-[Download the Excel Workbook](./GLAB_330.2.1_Temperature_Sales_analysis.xlsx)
+- [View the Excel Workbook Online](https://1drv.ms/x/c/cfa519409e5f6b99/IQBGXN90ppbnRJNLsPEVdjrIAeetH46gS9hYuQKSCoMSm80?e=G3qRoQ)
+- [Download the Excel Workbook](./GLAB_330.2.1_Temperature_Sales_analysis.xlsx)
 
 This project explores the relationship between daily temperature and ice cream sales using descriptive statistics, covariance, Pearson correlation, and data visualization.
 
